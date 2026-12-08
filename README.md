@@ -8,13 +8,21 @@ Week 4 — Capstone Deployment: Titanic Survival PredictionEnd-to-end deployment
 │   └── model_metadata.json
 
 ├── app_fastapi.py
+
 ├── app_flask.py
+
 ├── cleaned_titanic.csv
+
 ├── week4_capstone_deployment.ipynb
+
 ├── week4_capstone_summary.png
+
 ├── week4_metrics_summary.json
+
 ├── week4_test_predictions.csv
+
 ├── Week4_Capstone_Deployment_Report_Verified.docx
+
 └── README.md
 
 Key Results & ArtifactsDataset & Features: cleaned_titanic.csv ($891$ modeling rows; target distribution {0: 549, 1: 342}), $7$ numeric features (Pclass, Age, SibSp, Parch, Fare, FamilySize, IsAlone), and Sex ({'female': 0, 'male': 1, 'f': 0, 'm': 1}).
