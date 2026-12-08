@@ -1,0 +1,87 @@
+{
+  "model_comparison": [
+    {
+      "Model": "Tuned Random Forest",
+      "CV Mean (%)": 83.85,
+      "Train Acc (%)": 91.15,
+      "Test Acc (%)": 81.01,
+      "Gap (pp)": 10.15,
+      "Precision": 0.7778,
+      "Recall": 0.7101,
+      "F1": 0.7424,
+      "ROC-AUC": 0.8344
+    },
+    {
+      "Model": "Regularized RF (depth=6, leaf=4)",
+      "CV Mean (%)": 81.88,
+      "Train Acc (%)": 87.64,
+      "Test Acc (%)": 80.45,
+      "Gap (pp)": 7.19,
+      "Precision": 0.8148,
+      "Recall": 0.6377,
+      "F1": 0.7154,
+      "ROC-AUC": 0.8404
+    },
+    {
+      "Model": "Gradient Boosting",
+      "CV Mean (%)": 82.3,
+      "Train Acc (%)": 90.73,
+      "Test Acc (%)": 79.89,
+      "Gap (pp)": 10.84,
+      "Precision": 0.8113,
+      "Recall": 0.6232,
+      "F1": 0.7049,
+      "ROC-AUC": 0.8097
+    },
+    {
+      "Model": "Logistic Regression",
+      "CV Mean (%)": 79.64,
+      "Train Acc (%)": 80.2,
+      "Test Acc (%)": 81.56,
+      "Gap (pp)": -1.37,
+      "Precision": 0.7903,
+      "Recall": 0.7101,
+      "F1": 0.7481,
+      "ROC-AUC": 0.8593
+    }
+  ],
+  "final_model_metrics": {
+    "train_accuracy_pct": 91.15,
+    "test_accuracy_pct": 81.01,
+    "generalization_gap_pct": 10.15,
+    "cv_5fold_mean_pct": 83.85,
+    "cv_5fold_std_pct": 1.9,
+    "test_precision": 0.7778,
+    "test_recall": 0.7101,
+    "test_f1": 0.7424,
+    "test_roc_auc": 0.8344,
+    "confusion_matrix": [
+      [
+        96,
+        14
+      ],
+      [
+        20,
+        49
+      ]
+    ]
+  },
+  "unsupervised_summary": {
+    "pca_pc1_var_pct": 43.83,
+    "pca_pc2_var_pct": 23.81,
+    "pca_cumulative_var_pct": 67.63,
+    "selected_k": 8,
+    "inertia_at_selected_k": 1691.99,
+    "silhouette_at_selected_k": 0.4156,
+    "davies_bouldin_at_selected_k": 1.0688
+  },
+  "artifacts_generated": [
+    "artifacts\\titanic_rf_pipeline.joblib",
+    "artifacts\\titanic_rf_pipeline.pkl",
+    "artifacts\\model_metadata.json",
+    "app_flask.py",
+    "app_fastapi.py",
+    "week4_test_predictions.csv",
+    "week4_capstone_summary.png"
+  ]
+}
