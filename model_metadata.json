@@ -1,0 +1,61 @@
+{
+  "model_type": "sklearn.pipeline.Pipeline (ColumnTransformer + RandomForestClassifier)",
+  "feature_columns": [
+    "Pclass",
+    "Age",
+    "SibSp",
+    "Parch",
+    "Fare",
+    "FamilySize",
+    "IsAlone",
+    "Sex"
+  ],
+  "numeric_features": [
+    "Pclass",
+    "Age",
+    "SibSp",
+    "Parch",
+    "Fare",
+    "FamilySize",
+    "IsAlone"
+  ],
+  "categorical_features": [
+    "Sex"
+  ],
+  "best_params": {
+    "max_depth": null,
+    "min_samples_leaf": 2,
+    "min_samples_split": 2,
+    "n_estimators": 100
+  },
+  "metrics": {
+    "train_accuracy_pct": 91.15,
+    "test_accuracy_pct": 81.01,
+    "generalization_gap_pct": 10.15,
+    "cv_5fold_mean_pct": 83.85,
+    "cv_5fold_std_pct": 1.9,
+    "test_precision": 0.7778,
+    "test_recall": 0.7101,
+    "test_f1": 0.7424,
+    "test_roc_auc": 0.8344,
+    "confusion_matrix": [
+      [
+        96,
+        14
+      ],
+      [
+        20,
+        49
+      ]
+    ]
+  },
+  "unsupervised_summary": {
+    "pca_pc1_var_pct": 43.83,
+    "pca_pc2_var_pct": 23.81,
+    "pca_cumulative_var_pct": 67.63,
+    "selected_k": 8,
+    "inertia_at_selected_k": 1691.99,
+    "silhouette_at_selected_k": 0.4156,
+    "davies_bouldin_at_selected_k": 1.0688
+  }
+}
